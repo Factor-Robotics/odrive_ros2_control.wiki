@@ -31,7 +31,7 @@ colcon build
 ### Run the demo
 The demo launch file will load and start velocity controller on axis0:
 ```
-ros2 launch odrive_bringup odrive.launch.py
+ros2 launch odrive_demo_bringup odrive_multi_interface.launch.py
 ```
 
 Send velocity command in another terminal, the motor should start to rotate at a speed of 1 rad/s:
